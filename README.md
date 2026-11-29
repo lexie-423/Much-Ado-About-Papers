@@ -30,14 +30,3 @@
 ## Much Ado About Something
 
 [📂 有趣的文章](Much-Ado-About-Something/) · 一些值得多看一眼的奇思妙想。
-
-## 收藏文章
-
-把 PDF 放进相关的话题文件夹，再在该文件夹的 README 表格加一行，填入DOI、出版社等信息。附录放在“附录”列：可链接独立文件，也可标注正文内的 PDF 页码；暂未获取时填“未获取”。
-
-## Paper Trail
-
-以某篇文章为起点建立一个 [Paper Trail](clusters/README.md)。文件夹内可以放它的前置工作、后续延伸、相关工作，以及我们自己的共同疑问。
-
-每个 Paper Trail 设有一个 Issue 评论区。
-

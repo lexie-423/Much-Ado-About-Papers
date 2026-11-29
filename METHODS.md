@@ -2,8 +2,6 @@
 
 [返回首页](README.md) · [Paper Trail](clusters/README.md)
 
-按话题与方法交叉浏览。点击 **↗** 打开文献文件夹。
-
 | 方法 / 话题 | 库存采购 | 供应链 | 服务运营 | 生产调度 | 物流履约 | 居家医疗 | 交通运输 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **数学优化** | [↗](papers/inventory-procurement/by-method/mathematical-optimization/ "库存采购 × Mathematical Optimization") | [↗](papers/supply-chain-contracts/by-method/mathematical-optimization/ "供应链 × Mathematical Optimization") | [↗](papers/service-operations/by-method/mathematical-optimization/ "服务运营 × Mathematical Optimization") | [↗](papers/production-scheduling/by-method/mathematical-optimization/ "生产调度 × Mathematical Optimization") | [↗](papers/logistics-fulfillment/by-method/mathematical-optimization/ "物流履约 × Mathematical Optimization") | [↗](papers/home-healthcare/by-method/mathematical-optimization/ "居家医疗 × Mathematical Optimization") | [↗](papers/transportation/by-method/mathematical-optimization/ "交通运输 × Mathematical Optimization") |
