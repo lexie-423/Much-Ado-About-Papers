@@ -9,10 +9,6 @@
   <p><sub>— William Shakespeare, <em>Much Ado About Nothing(《无事生非》)</em> · Balthasar · Act 2, Scene 3</sub></p>
 </blockquote>
 
-📚 **Store intriguing works.**<br>
-💡 **Share illuminating insights.**<br>
-✨ **Spark improbable ideas.**
-
 **[按话题](#topics) · [按话题 × 方法](METHODS.md) · [Paper Trail](clusters/README.md) · [杂烩](Much-Ado-About-Something/)**
 
 ## Topics
