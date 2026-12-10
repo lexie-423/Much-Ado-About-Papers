@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Pool 维护"
+  short_description: "维护论文、分类、附录和 Paper Trail，核对 fork 目标与文献链接"
+  default_prompt: "使用 $paper-pool-maintainer 维护当前仓库中的论文、分类和 Paper Trail，并检查相关链接。"

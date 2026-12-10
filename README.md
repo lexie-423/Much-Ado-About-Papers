@@ -26,3 +26,11 @@
 ## 杂烩
 
 [📂 杂烩](Much-Ado-About-Something/)
+
+## 维护
+
+Fork 并克隆后，在仓库中打开 Codex，使用 [$paper-pool-maintainer](.agents/skills/paper-pool-maintainer/SKILL.md)；其他 AI 助手也可以直接读取该文件。
+
+```text
+$paper-pool-maintainer 将新论文收录到当前仓库，更新话题、方法及附录链接。
+```
