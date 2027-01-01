@@ -1,9 +1,0 @@
-# Service Operations × Game Theory & Mechanism Design
-
-[← Service Operations](../../README.md) · [话题 × 方法矩阵](../../../../METHODS.md) · [Paper Trail](../../../../clusters/README.md)
-
-| 年份 | 文献 / 链接 | 期刊 | PDF | 附录 | 关键词 | Paper Trail |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2019 | [Strategic Consumers, Revenue Management, and the Design of Loyalty Programs](https://doi.org/10.1287/mnsc.2018.3139) | Management Science | [📄 PDF](../../2019-Chun-Strategic-Consumers-Loyalty-Programs.pdf) | [期刊版附录 PDF](../../appendices/2019-Chun-Loyalty-Programs-Appendix.pdf) | Chun & Ovchinnikov；会员忠诚计划、策略性消费者、收益管理 | [Strategic Consumers](../../../../clusters/strategic-consumers.md) |
-| 2023 | [Restricting Speculative Reselling: When “How Much” Is the Question](https://doi.org/10.1287/mksc.2022.1383) | Marketing Science | [📄 PDF](../../2023-Kuksov-Liao-Restricting-Speculative-Reselling.pdf) | — | Kuksov & Liao；投机转售、预售、容量约束、消费者估值不确定性；2022 年在线发表 | — |
-| 2026 | [Is Continuity All We Need? A Modeling Approach to Evaluating Relational Continuity in Primary Care](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6551140) | Working paper | [📄 PDF](../../2026-Ghosh-Relational-Continuity-Primary-Care.pdf) | [正文内，PDF p.45 起](../../2026-Ghosh-Relational-Continuity-Primary-Care.pdf#page=45) | Ghosh, Savva & Zhong；基层医疗连续性、资源池化、等待时间、均值场排队模型与患者均衡 | — |
