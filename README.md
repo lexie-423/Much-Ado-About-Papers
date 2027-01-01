@@ -15,22 +15,12 @@
 
 | 话题 | 内容 |
 | --- | --- |
-| [Inventory & Procurement](papers/inventory-procurement/README.md) | 库存、补货、供应商选择与采购 |
-| [Supply Chain Coordination & Contracts](papers/supply-chain-contracts/README.md) | 协调、契约、信息共享与激励 |
-| [Service Operations](papers/service-operations/README.md) | 服务系统、人员配置、预约与容量管理 |
-| [Production & Scheduling](papers/production-scheduling/README.md) | 生产计划、作业调度、维护与质量管理 |
-| [Logistics & Fulfillment](papers/logistics-fulfillment/README.md) | 选址、配送、路径规划、仓储与履约 |
-| [Transportation](papers/transportation/README.md) | 交通网络、公共交通、出行需求、共享出行、交通拥堵与运输运营 |
-| [Home Healthcare](papers/home-healthcare/README.md) | 居家医疗与护理的各类研究|
+| [Healthcare Operations](papers/healthcare-operations/README.md) | 医院运营、基层医疗、围产与产科、居家医疗及健康公平 |
+| [Routing, Logistics & Transportation](papers/routing-and-logistics/README.md) | 路径规划、配送、选址、卡车—无人机/机器人协同与交通运营 |
+| [Markets, Pricing & Service Systems](papers/markets-and-service-systems/README.md) | 策略性消费者、收益管理、转售、拍卖、平台匹配与服务排队 |
+| [Supply Chain & Production](papers/supply-chain-and-production/README.md) | 库存管理、快速响应、供应链契约、采购与生产调度 |
+| [General OR & Methodology](papers/general-or-methodology/README.md) | 面向通用组合优化与随机优化的算法、求解器与学习框架 |
 
 ## 杂烩
 
 [📂 杂烩](Much-Ado-About-Something/)
-
-## 维护
-
-Fork 并克隆后，在仓库中打开 Codex，使用 [$paper-pool-maintainer](.agents/skills/paper-pool-maintainer/SKILL.md)；其他 AI 助手也可以直接读取该文件。
-
-```text
-$paper-pool-maintainer 将新论文收录到当前仓库，更新话题、方法及附录链接。
-```
